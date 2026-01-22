@@ -1,0 +1,9 @@
+# Your app's Client ID from https://developer.spotify.com/dashboard
+SPOTIFY_CLIENT_ID=spotify_client_id
+
+# IMPORTANT: use a loopback IP redirect you added in the Spotify dashboard (not "localhost")
+# Example: http://127.0.0.1:9876/callback
+SPOTIFY_REDIRECT_URI=http://127.0.0.1:34895/spotify/callback
+
+# Optional device to target; otherwise the currently active device is used
+# SPOTIFY_DEVICE_ID=your_device_id
